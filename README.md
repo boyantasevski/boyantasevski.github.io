@@ -4,7 +4,7 @@ Public pages for Boyan Tasevski's iPhone apps, served free by GitHub Pages.
 
 Each app has its own folder with the two pages App Store Connect needs:
 
-- `meals/` — app page and `icon.png`
+- `meals/` — State of Plate: Food & Mood (called Meals before; the address stays): app page and `icon.png`
 - `meals/privacy/` — Privacy Policy URL: https://boyantasevski.github.io/meals/privacy/
 - `meals/support/` — Support URL: https://boyantasevski.github.io/meals/support/
 
@@ -17,4 +17,4 @@ Each app has its own folder with the two pages App Store Connect needs:
 
 ## Keeping the privacy policy true
 
-Update `privacy/index.html`, with a new date, before releasing any version that sends a new kind of data off the phone. Today only barcode numbers leave it (Open Food Facts); plate photos are estimated on the phone. A future optional closer look would send plate photos to Apple's Private Cloud Compute: update the policy before that version ships.
+Update `privacy/index.html`, with a new date, before releasing any version that sends a new kind of data off the phone. Today only barcode numbers leave it (Open Food Facts); plate photos are estimated on the phone.
