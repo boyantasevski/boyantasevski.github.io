@@ -4,7 +4,7 @@ Public pages for Boyan Tasevski's iPhone apps, served free by GitHub Pages.
 
 Each app has its own folder with the two pages App Store Connect needs:
 
-- `meals/` — State of Plate: Food & Mood (called Meals before; the address stays): app page and `icon.png`
+- `meals/` — Gusto: Food & Mood (called Meals before; the address stays): app page and `icon.png`
 - `meals/privacy/` — Privacy Policy URL: https://boyantasevski.github.io/meals/privacy/
 - `meals/support/` — Support URL: https://boyantasevski.github.io/meals/support/
 
